@@ -11,6 +11,7 @@ import { HUD } from './HUD.js';
 import { SolarSystem } from './SolarSystem.js';
 import { EarthOrbits } from './Orbits.js';
 import { Stellarium } from './Stars.js';
+import { initWindows, setFlyCallback } from './windows/WindowInit.js';
 
 const clock = new THREE.Timer();
 const raycaster = new THREE.Raycaster();
@@ -174,6 +175,11 @@ async function init() {
 
   loader.classList.add('hidden');
   document.getElementById('hud').classList.add('visible');
+
+  // ═══ WORLD MONITOR WINDOWS ═══
+  // Initialize draggable data panels overlaid on the globe
+  setFlyCallback((lat, lon) => flyToLatLon(lat, lon, `${lat.toFixed(2)}, ${lon.toFixed(2)}`));
+  const { wm, refresher } = initWindows();
 
   window.addEventListener('mousemove', (e) => {
     mouse.x = (e.clientX / window.innerWidth) * 2 - 1;

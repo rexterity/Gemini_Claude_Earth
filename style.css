@@ -477,7 +477,7 @@ canvas {
 
 .hud-stats {
     position: fixed;
-    bottom: 20px;
+    bottom: 52px;
     right: 24px;
     text-align: right;
     min-width: 140px;
@@ -492,7 +492,7 @@ canvas {
 /* ═══ WORLD PULSE ═══ */
 .hud-pulse {
     position: fixed;
-    bottom: 65px;
+    bottom: 97px;
     right: 24px;
     text-align: right;
     min-width: 170px;
@@ -545,7 +545,7 @@ canvas {
 /* ═══ CONTROLS ═══ */
 .hud-controls {
     position: fixed;
-    bottom: 20px;
+    bottom: 52px;
     left: 24px;
     font-size: 0.6rem;
     color: var(--text-muted);
@@ -557,7 +557,7 @@ canvas {
 /* ═══ LAYER BUTTONS ═══ */
 .hud-layers {
     position: fixed;
-    bottom: 24px;
+    bottom: 52px;
     left: 50%;
     transform: translateX(-50%);
     display: flex;
